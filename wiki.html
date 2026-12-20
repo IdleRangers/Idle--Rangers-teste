@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wiki · Idle Rangers</title>
+<style>
+:root{--bg:#0b0e14;--pn:#11151d;--ln:#2a3140;--tx:#e8ecf4;--mu:#9aa3b4;--gd:#ffd34d;--rd:#e2394a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#0b0e14ee;border-bottom:1px solid var(--ln);backdrop-filter:blur(6px)}
+.hd{max-width:1060px;margin:0 auto;padding:12px 18px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.hd b{font:900 18px system-ui;color:var(--gd);letter-spacing:.5px;margin-right:auto}
+.hd a{color:var(--mu);text-decoration:none;font:700 13px system-ui}
+.hd a:hover{color:var(--tx)}
+main{max-width:1060px;margin:0 auto;padding:18px 18px 80px}
+h1{font:900 30px system-ui;margin:10px 0 4px}
+h2{font:900 22px system-ui;margin:42px 0 10px;padding-top:8px;border-top:1px solid var(--ln);color:var(--gd)}
+h3{font:800 17px system-ui;margin:24px 0 8px}
+p{margin:8px 0}
+.mu{color:var(--mu)}
+.box{background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:12px 14px;margin:12px 0}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:560px;background:var(--pn);border:1px solid var(--ln);border-radius:10px;overflow:hidden}
+th,td{padding:8px 10px;border-bottom:1px solid var(--ln);text-align:left;vertical-align:top}
+th{background:#171c26;font:800 13px system-ui;color:#cfd6e3}
+tr:last-child td{border-bottom:0}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.c{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;background:#232a37;font:700 12px system-ui;color:#cfd6e3}
+ul{margin:6px 0 6px 20px;padding:0}
+li{margin:3px 0}
+footer{color:var(--mu);font-size:13px;margin-top:50px}
+</style>
+</head>
+<body>
+<header><div class="hd"><b>IDLE RANGERS · WIKI</b>
+<a href="#regras">Regras</a><a href="#moedas">Moedas</a><a href="#comuns">Caçada</a><a href="#chefes">Chefes</a><a href="#viloes">Vilões</a><a href="#montar">Montar</a><a href="#armas">Armas</a><a href="#alien">Alien</a><a href="#time">Time</a><a href="#outros">Outros</a></div></header>
+<main>
+<h1>Wiki do jogador</h1>
+<p class="mu">Versão do jogo: v107 · chances, drops, valores e sistemas. Números marcados como <span class="tag">provisório</span> ainda podem mudar.</p>
+
+<h2 id="regras">Regras que valem para tudo</h2>
+<ul>
+<li>Créditos e XP vêm sempre. Itens são sorteios independentes: não existe garantia depois de X abates.</li>
+<li>O jogo continua no mesmo ritmo com a aba ou a janela em segundo plano. Fechando o jogo, nada cai.</li>
+<li><b>VIP</b> não muda nenhuma chance: dá +30% de XP e créditos e varre os sinais do detector sozinho (os sinais não somem).</li>
+<li><b>Penalidade de nível</b> (só na caçada): se o Ranger passa do nível máximo do mapa, a chance de itens cai. Até +10 níveis 100%; +11 a 25 90%; +26 a 50 75%; +51 a 100 50%; +101 a 200 30%; +201 a 400 15%; acima disso 10%. Não vale para os vilões invocados, para o Token do Dragão da Pedreira nem para o fragmento do Centro de Treinamento.</li>
+</ul>
+
+<h2 id="moedas">Moedas do Poder e traços raros</h2>
+<p>Cada inimigo comum derrotado deixa um <b>sinal</b> para o Detector. A Moeda do Poder dos inimigos comuns só sai varrendo o sinal. Sem VIP, o sinal some em 12 s.</p>
+<div class="tw"><table>
+<tr><th>O quê</th><th>Chance</th><th>Observação</th></tr>
+<tr><td>Moeda do Poder ao varrer</td><td class="n">0,6% (1 em 167)</td><td>Cargas: simples x1,5 · Carga 2 x2 · Carga 3 x3 · especial x4 (gasta 1 por sinal)</td></tr>
+<tr><td>Moeda sair <b>Ninjetti</b></td><td class="n">1 em 16.000</td><td>1 em 8.000 com Detector Modificado</td></tr>
+<tr><td>Moeda sair <b>Metálico</b></td><td class="n">1 em 24.000</td><td>1 em 12.000 com Detector Modificado</td></tr>
+<tr><td>Alien Ranger sair <b>Ancestral</b></td><td class="n">1 em 8.000</td><td>1 em 4.000 com Detector Modificado · <span class="tag">provisório</span></td></tr>
+</table></div>
+<p>O <b>Detector Modificado</b> (Loja de Diamantes) dobra só a chance do traço raro. Não muda a chance de achar moeda.</p>
+<p>A janela "Moeda do Poder encontrada" mostra o tipo junto do nome: <i>Ranger Vermelho Normal</i>, <i>Ranger Vermelho Ninjetti</i>, <i>Ranger Vermelho Metálico</i>, <i>Alien Vermelho Ancestral</i>.</p>
+<h3>Força por tipo (IP)</h3>
+<p>O IP é sorteado dentro de uma faixa por tipo; a sorte do Ranger escolhe o ponto da faixa. Nunca chega a 10.</p>
+<div class="tw"><table>
+<tr><th>Tipo</th><th>Faixa de IP</th><th>Média</th></tr>
+<tr><td>Comum (inclui Alien Rangers e Ancestrais)</td><td class="n">até ~6,8</td><td class="n">2,5</td></tr>
+<tr><td>Ninjetti</td><td class="n">3,2 a 7,8</td><td class="n">4,7</td></tr>
+<tr><td>Metálico</td><td class="n">3,5 a 8,5</td><td class="n">5,2</td></tr>
+<tr><td>Verde</td><td class="n">6,5 a 9,2</td><td class="n">7,1</td></tr>
+<tr><td>Branco</td><td class="n">7 a 9</td><td class="n">7,8</td></tr>
+<tr><td>Branco Ninjetti</td><td class="n">7,5 a 9,3</td><td class="n">8,2</td></tr>
+<tr><td>Branco Metálico</td><td class="n">8 a 9,6</td><td class="n">8,7</td></tr>
+</table></div>
+
+<h2 id="comuns">Inimigos comuns da caçada</h2>
+<div class="tw"><table>
+<tr><th>Item</th><th>Chance por abate</th><th>1 em…</th><th>Observação</th></tr>
+<tr><td>Sinal do Detector</td><td class="n">100%</td><td class="n">1</td><td>Moeda só varrendo</td></tr>
+<tr><td>Cristal de Poder (cor sorteada entre 7)</td><td class="n">0,1%</td><td class="n">1.000</td><td>Cada cor ~1 em 7.000</td></tr>
+<tr><td>Célula de Energia</td><td class="n">0,3%</td><td class="n">333</td><td>Material de Amplificador</td></tr>
+<tr><td>Circuito Tecnológico</td><td class="n">0,15%</td><td class="n">667</td><td>Material de Amplificador</td></tr>
+<tr><td>Componente Mecânico</td><td class="n">0,05%</td><td class="n">2.000</td><td>Material de Amplificador</td></tr>
+<tr><td>Token do Dragão</td><td class="n">0,00067%</td><td class="n">150.000</td><td>Só na Pedreira, sem penalidade de nível</td></tr>
+</table></div>
+<p>O Soldado de elite (5% de chance, 3 a 8 níveis acima) dá 2x XP, com as mesmas chances de itens.</p>
+<h3>Mapas</h3>
+<div class="tw"><table>
+<tr><th>Mapa</th><th>Níveis</th><th>Chefe do mapa (a cada 15 min)</th></tr>
+<tr><td>Alameda dos Anjos</td><td class="n">1–10</td><td>Goldar</td></tr>
+<tr><td>Escola</td><td class="n">10–30</td><td>Madame Woe</td></tr>
+<tr><td>Parque</td><td class="n">30–50</td><td>Chunky Chicken</td></tr>
+<tr><td>Praia</td><td class="n">50–80</td><td>Casco de Guerra</td></tr>
+<tr><td>Floresta</td><td class="n">80–120</td><td>Bones</td></tr>
+<tr><td>Pedreira</td><td class="n">120–170</td><td>Ranger Verde Corrompido</td></tr>
+<tr><td>Canteiro de Obras</td><td class="n">170–230</td><td>Mega Massa Azul</td></tr>
+<tr><td>Deserto</td><td class="n">230–300</td><td>Mega Massa Rosa</td></tr>
+<tr><td>Covil dos Mega Massas</td><td class="n">300–380</td><td>Reveza: Mega Azul, Mega Rosa, Chunky</td></tr>
+<tr><td>Dimensão Sombria</td><td class="n">380–450</td><td>Reveza: Bones, Casco de Guerra</td></tr>
+<tr><td>Lua · Palácio da Rita</td><td class="n">450–500</td><td>Reveza: Goldar, Madame Woe</td></tr>
+<tr><td><b>Floresta dos Tengas</b> (novo)</td><td class="n">400–500</td><td>Sem chefe por enquanto. Só Tengas. Moeda achada aqui vira <b>Alien Ranger</b>.</td></tr>
+</table></div>
+
+<h2 id="chefes">Chefes de mapa e Mega Massas</h2>
+<p>A moeda de chefe cai direto pela chance, sem detector, e não tem raridade mínima.</p>
+<div class="tw"><table>
+<tr><th>Item</th><th>Chefe com nome</th><th>Mega Massa chefe de mapa</th><th>Mega Massa invasor</th></tr>
+<tr><td>Moeda do Poder (cor sorteada)</td><td class="n">10%</td><td class="n">3%</td><td class="n">3%</td></tr>
+<tr><td>Cristal de Poder</td><td class="n">5%</td><td class="n">2%</td><td class="n">2%</td></tr>
+<tr><td>Moeda das Trevas</td><td class="n">1,4% (1 em 71)</td><td class="n">1,4%</td><td class="n">0,233% (1 em 429)</td></tr>
+<tr><td>Token do Dragão</td><td>1,2% (só o Verde da Pedreira, no lugar da Moeda das Trevas)</td><td>não</td><td>não</td></tr>
+<tr><td>Fragmento do Centro de Treinamento</td><td class="n">0,5%</td><td class="n">0,5%</td><td>não</td></tr>
+</table></div>
+
+<h2 id="viloes">Vilões invocados</h2>
+<p>Rita e Lord Zedd são chamados com Moeda das Trevas; o Ranger Verde Corrompido, com Token do Dragão. Sem penalidade de nível. <b>Não soltam mais Zords, fragmentos de morfador nem armas.</b></p>
+<div class="box"><b>Lutar em sequência:</b> na aba Chefes, escolha o chefe e quantas lutas. Cada luta gasta 1 moeda/token e acontece de verdade, uma depois da outra. No fim aparece um resumo com tudo o que caiu. Dá para parar no fim da luta atual; uma derrota encerra a sequência.</div>
+<h3>Rita Repulsa (Nv 150)</h3>
+<div class="tw"><table>
+<tr><th>Item</th><th>Chance</th></tr>
+<tr><td>10.000 créditos e 450.000 XP</td><td>garantido</td></tr>
+<tr><td>Cristais de Poder</td><td>3 a 5, garantido</td></tr>
+<tr><td>Moeda do Poder (cor sorteada, mínimo Raro e NP 3 ou mais; pode sair Ninjetti/Metálico)</td><td class="n">10% (1 em 10)</td></tr>
+</table></div>
+<h3>Ranger Verde Corrompido (Nv 250)</h3>
+<div class="tw"><table>
+<tr><th>Item</th><th>Chance</th></tr>
+<tr><td>20.000 créditos e 1.200.000 XP</td><td>garantido</td></tr>
+<tr><td>Cristais de Poder</td><td>3 a 5, garantido</td></tr>
+<tr><td>Fragmento de Moeda do Poder Verde</td><td class="n">1% (1 em 100)</td></tr>
+<tr><td>Moeda do Poder Verde inteira (mínimo Épico, nunca Ninjetti/Metálico)</td><td class="n">0,01% (1 em 10.000)</td></tr>
+<tr><td>Fragmento do Escudo do Dragão</td><td class="n">0,667% (1 em 150)</td></tr>
+<tr><td>Escudo do Dragão pronto</td><td class="n">0,02% (1 em 5.000)</td></tr>
+</table></div>
+<h3>Lord Zedd (Nv 400)</h3>
+<div class="tw"><table>
+<tr><th>Item</th><th>Chance</th></tr>
+<tr><td>30.000 créditos e 4.000.000 XP</td><td>garantido</td></tr>
+<tr><td>Cristais de Poder</td><td>3 a 5, garantido</td></tr>
+<tr><td>Moeda do Poder (cor sorteada, mínimo Raro e NP 3 ou mais; pode sair Ninjetti/Metálico)</td><td class="n">14% (1 em 7)</td></tr>
+<tr><td>Fragmento da Moeda Branca</td><td class="n">0,5% (1 em 200)</td></tr>
+<tr><td>Moeda Branca inteira (mínimo Épico, pode sair Ninjetti/Metálico)</td><td class="n">0,0001% (1 em 1.000.000)</td></tr>
+</table></div>
+
+<h2 id="montar">Como montar e para que serve</h2>
+<div class="tw"><table>
+<tr><th>Junta</th><th>Vira</th><th>Onde</th><th>Detalhe</th></tr>
+<tr><td>10 Fragmentos de Moeda da mesma cor</td><td>Moeda do Poder dessa cor</td><td>Oficina › Fragmentos</td><td>Sem custo, mínimo Raro</td></tr>
+<tr><td>10 Fragmentos de Moeda Verde</td><td>Moeda do Poder Verde</td><td>Oficina › Fragmentos</td><td>Mínimo Épico</td></tr>
+<tr><td><b>10</b> Fragmentos de Moeda Branca</td><td>Moeda Branca (Ranger Branco)</td><td>Oficina › Fragmentos</td><td>Mínimo Épico</td></tr>
+<tr><td>10 Fragmentos do Escudo do Dragão</td><td>Escudo do Dragão</td><td>Oficina › Equip. especiais</td><td>+10% força e +10% IP</td></tr>
+<tr><td>10 Fragmentos do Centro de Treinamento</td><td>Centro de Treinamento</td><td>Sala na Central de Comando</td><td>Comum 50% · Raro 30% · Épico 12% · Lendário 6% · Mítico 2%</td></tr>
+<tr><td>5 Células + 2 Circuitos + 10.000 créditos</td><td>Amplificador de Poder</td><td>Oficina › Amplificadores</td><td>+5% ataque por 1 h</td></tr>
+<tr><td>5 Células + 2 Componentes + 10.000 créditos</td><td>Gerador de Proteção</td><td>Oficina › Amplificadores</td><td>+5% defesa por 1 h</td></tr>
+<tr><td>8 Células + 3 Circuitos + 15.000 créditos</td><td>Sobrecarga Elétrica</td><td>Oficina › Amplificadores</td><td>+5% recuperação de energia por 1 h</td></tr>
+</table></div>
+<p>Moeda das Trevas invoca Rita e Zedd. Token do Dragão invoca o Verde Corrompido.</p>
+<p><b>Colete do Ranger Branco:</b> todo Ranger Branco já vem com o colete. Ele não cai de chefe, não passa para outro Ranger e não dá bônus.</p>
+
+<h2 id="armas">Armas e golpes</h2>
+<p>Cada Ranger já vem com <b>a própria arma</b> desde o recrutamento. Armas não caem mais, não têm fragmentos nem raridade. (Quem tinha armas, fragmentos de arma ou Arsenal recebeu créditos no lugar.)</p>
+<p>Todo Ranger tem <b>5 golpes base</b>: 4 golpes próprios, liberados nos níveis 1, 10, 25 e 50, mais o golpe da arma. O especial (ultimate) continua no Nv 300. Os golpes saem sozinhos durante a caçada. Chefes não podem ser puxados, empurrados nem interrompidos.</p>
+<h3>Mighty Morphin</h3>
+<div class="tw"><table>
+<tr><th>Ranger</th><th>Arma</th><th>Golpe</th><th>O que faz</th><th>Alcance</th><th>Alvos</th><th>Recarga</th></tr>
+<tr><td><span class="c" style="background:#e2394a"></span>Vermelho</td><td>Espada do Poder</td><td>Corte do Tiranossauro</td><td>Corte vermelho em linha reta</td><td class="n">4</td><td class="n">até 4</td><td class="n">7 s</td></tr>
+<tr><td><span class="c" style="background:#555"></span>Preto</td><td>Machado do Poder</td><td>Giro do Mastodonte</td><td>Puxa até 5 inimigos próximos e causa dano em área</td><td class="n">3</td><td class="n">até 5</td><td class="n">9 s</td></tr>
+<tr><td><span class="c" style="background:#3a7bff"></span>Azul</td><td>Lança do Poder</td><td>Turbilhão do Tricerátops</td><td>Gira a lança, dano em volta e atordoa</td><td class="n">1</td><td class="n">todos em volta</td><td class="n">9 s</td></tr>
+<tr><td><span class="c" style="background:#ffd34d"></span>Amarela</td><td>Adagas do Poder</td><td>Presas do Tigre</td><td>4 cortes rápidos e sangramento</td><td class="n">1</td><td class="n">1</td><td class="n">6 s</td></tr>
+<tr><td><span class="c" style="background:#ff79c6"></span>Rosa</td><td>Arco do Poder</td><td>Flecha do Pterodáctilo</td><td>Flecha concentrada num alvo</td><td class="n">6</td><td class="n">1</td><td class="n">7 s</td></tr>
+<tr><td><span class="c" style="background:#2fbf6a"></span>Verde</td><td>Adaga do Dragão</td><td>Corte do Dragão</td><td>Meia-lua verde no alvo e ao lado</td><td class="n">3</td><td class="n">até 4</td><td class="n">8 s</td></tr>
+<tr><td><span class="c" style="background:#fff"></span>Branco</td><td>Saba</td><td>Luz do Tigre</td><td>Corte ascendente que interrompe o golpe do inimigo</td><td class="n">2</td><td class="n">1</td><td class="n">8 s</td></tr>
+</table></div>
+<h3>Alien Rangers</h3>
+<div class="tw"><table>
+<tr><th>Ranger</th><th>Arma</th><th>Golpe</th><th>O que faz</th><th>Alcance</th><th>Alvos</th><th>Recarga</th></tr>
+<tr><td><span class="c" style="background:#e2394a"></span>Vermelho</td><td>Red Slicer</td><td>Giro Bumerangue</td><td>Bumerangue circula o Ranger</td><td class="n">3</td><td class="n">até 6</td><td class="n">9 s</td></tr>
+<tr><td><span class="c" style="background:#555"></span>Preto</td><td>Black Bow</td><td>Rajada Sombria</td><td>3 flechas em leque, em direções diferentes</td><td class="n">5</td><td class="n">até 3</td><td class="n">7 s</td></tr>
+<tr><td><span class="c" style="background:#3a7bff"></span>Azul</td><td>Blue Shot</td><td>Corrente de Aquitar</td><td>Jato de água, empurra 2 casas e deixa lento</td><td class="n">4</td><td class="n">1</td><td class="n">8 s</td></tr>
+<tr><td><span class="c" style="background:#ffd34d"></span>Amarelo</td><td>Yellow Claw</td><td>Garra de Captura</td><td>Puxa um inimigo distante e dá golpe pesado</td><td class="n">5</td><td class="n">1</td><td class="n">8 s</td></tr>
+<tr><td><span class="c" style="background:#fff"></span>Branca</td><td>White Beak</td><td>Corte da Garça</td><td>Avança, 2 cortes rápidos e interrompe</td><td class="n">3</td><td class="n">1</td><td class="n">7 s</td></tr>
+</table></div>
+<h3>Zeo (temporada 2, ainda não no jogo)</h3>
+<p>Já definidos: Vermelho Zeo Power Sword (Estrela Flamejante, queimadura) · Verde Zeo Power Hatchets (Rompimento Zeo, reduz defesa) · Azul Zeo Power Axes (Investida Cruzada) · Amarela Zeo Power Double Clubs (Rajada de Nunchakus) · Rosa Zeo Power Disc (Guarda Zeo) · Dourado Golden Power Staff (Gold Rush). Nenhuma temporada é automaticamente mais forte que a anterior.</p>
+
+<h2 id="alien">Alien Rangers, Tengas e Ancestrais</h2>
+<ul>
+<li>Os Alien Rangers (Vermelho, Azul, Preto, Amarelo e Branco) vêm das Moedas do Poder achadas na <b>Floresta dos Tengas</b> (Nv 400–500, no Globo de Visão).</li>
+<li>Raridade, NP, Sintonia e IVs seguem o sorteio normal. Alien Ranger não pode sair Ninjetti nem Metálico, e o Alien Branco não tem os bônus do Ranger Branco.</li>
+<li>Os Tengas são os inimigos da região: Tenga, Tenga Ágil, Tenga Atirador, Tenga Guardião e Tenga Guerreiro. Ainda não há chefe nessa região.</li>
+</ul>
+<h3>Variante Ancestral</h3>
+<p>Mesma aparência do Alien + um símbolo dourado. <b>Não</b> ganha IP nem atributos: pode nascer fraco, como qualquer Ranger. O diferencial é a <b>6ª habilidade</b>, automática, com recarga de 30 s e sem custo de energia.</p>
+<div class="tw"><table>
+<tr><th>Cor</th><th>Ataque Especial Ancestral</th><th>O que faz</th></tr>
+<tr><td>Vermelho</td><td>Tempestade de Fogo Ancestral</td><td>Explosão de fogo em volta (3 casas), até 8 inimigos, queimadura</td></tr>
+<tr><td>Azul</td><td>Maremoto Ancestral</td><td>Onda em linha reta (6 casas), atravessa todos e deixa lento</td></tr>
+<tr><td>Preto</td><td>Terremoto Ancestral</td><td>O chão treme em volta (2 casas), até 8 inimigos, atordoa</td></tr>
+<tr><td>Amarelo</td><td>Relâmpago Ancestral</td><td>Raios em até 4 inimigos a até 6 casas</td></tr>
+<tr><td>Branco</td><td>Vendaval Ancestral</td><td>Tornado em linha (5 casas), até 6 inimigos, empurra 1 casa</td></tr>
+</table></div>
+<p>Ordem de raridade: Metálico (1 em 24.000) é mais raro e mais forte que Ninjetti (1 em 16.000). O Ancestral (1 em 8.000 Aliens) é raro pelo golpe, não pela força.</p>
+
+<h2 id="time">Time de 5</h2>
+<ul>
+<li>O time da caçada e do PVP pode <b>repetir cor</b> (ex.: 4 Vermelhos + Rosa).</li>
+<li>Com vaga livre o Ranger entra direto; com o time cheio, o jogo pergunta quem sai.</li>
+</ul>
+
+<h2 id="outros">Outros</h2>
+<ul>
+<li><b>Dicas de mouse:</b> só uma, aparece depois de 1 s parado em cima de itens e botões com dúvida. No mapa da caçada não aparece.</li>
+<li><b>Centro de Treinamento:</b> Rangers do Depósito ganham parte do XP de cada abate (Comum 1 vaga 25% · Raro 1 vaga 35% · Épico 1 vaga 42% · Lendário 1 vaga 50% · Mítico 2 vagas 50%).</li>
+<li><b>Zords:</b> trancados por enquanto.</li>
+<li><b>Poções e consumíveis:</b> não caem de inimigos; só na loja do Alpha.</li>
+</ul>
+<footer>Idle Rangers · wiki gerada para a versão v107 de teste.</footer>
+</main>
+</body>
+</html>
