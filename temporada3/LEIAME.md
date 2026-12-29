@@ -16,6 +16,7 @@ O jogo ainda não usa nada desta pasta: o `index.html` não carrega estes arquiv
 - `sprites/maligore.webp`: o Maligore, chefe de lava. `soco` são três bolas de fogo pela boca, `chute` as duas garradas e `especial` as garras no chão que abrem a fenda. Traz também `tiro`, `clarao` e `chama` (a coluna de fogo da fenda).
 - `sprites/chromite_sombras.webp`: o Chromite das Sombras, chefe. `soco` são duas rajadas, `chute` o murro com chute alto e `especial` a luz que cria o Ranger Vermelho das Sombras (`cl_surge`, `cl_corre`, `cl_arma`, `cl_some`). Traz também `tiro` e `clarao`.
 - O Maligore (`maligore.webp`) está guardado para a temporada do Espaço e não entra na Turbo.
+- `sprites/goldgoyle.webp`: o Goldgoyle, chefe. `soco` são três rajadas de energia pela pedra da barriga, `chute` o murro e o gancho, e `especial` a investida (corre do quadro 8 ao 15). Traz também `tiro` e `clarao`.
 - `sprites/quadros.json`: onde fica cada quadro e a ordem de cada movimento.
 
 Formato do `quadros.json`, por boneco:
