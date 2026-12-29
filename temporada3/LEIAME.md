@@ -1,6 +1,6 @@
 # Temporada 3: sprites guardados
 
-Esta pasta guarda os originais; o `index.html` não carrega estes arquivos. A temporada inteira (Nv 1300 a 1800, v166 e v167) já está no jogo com cópias próprias: os 8 mapas, os soldados e chefes deles, a Divatox, os cinco Rangers Turbo, o Ranger Fantasma e o Centurião Azul. Não são usados: o Maligore, guardado para a temporada do Espaço, e as peças citadas abaixo como sem uso.
+Esta pasta guarda os originais; o `index.html` não carrega estes arquivos. A temporada inteira (Nv 1300 a 1800, v166 a v168) já está no jogo com cópias próprias: os 8 mapas, os soldados e chefes deles, a Divatox, os cinco Rangers Turbo, o Ranger Fantasma e o Centurião Azul. Não são usados: o Maligore, guardado para a temporada do Espaço, e as peças citadas abaixo como sem uso.
 
 - `sprites/vermelho`, `azul`, `verde`, `amarela`, `rosa` (.webp): os cinco Rangers da temporada. `arma` é o golpe com a arma de cada um; `azul`, `verde` e `rosa` trazem também `tiro` e `clarao`.
 - `sprites/arma_*` (.webp, 96x96): a arma sozinha, para menu, ficha e botão do golpe.
