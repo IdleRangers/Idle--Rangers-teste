@@ -14,6 +14,8 @@ O jogo ainda não usa nada desta pasta: o `index.html` não carrega estes arquiv
 - `sprites/havoc.webp`: o General Havoc, chefe, de bastão. `soco` é o tiro do bastão, `chute` as duas pancadas e `especial` a chamada do Metallosaurus. Traz também `tiro`, `clarao` e `pisao` (a perna gigante, um quadro só, que o código faz cair).
 - `sprites/porto.webp`: o Porto, chefe, de escafandro. `soco` são dois tiros da pistola de brinquedo, `chute` a barrigada e `especial` a chamada dos torpedos rasantes (o torpedo é o do `divatox.webp`, girado pelo código). Traz também `tiro` e `clarao`.
 - `sprites/maligore.webp`: o Maligore, chefe de lava. `soco` são três bolas de fogo pela boca, `chute` as duas garradas e `especial` as garras no chão que abrem a fenda. Traz também `tiro`, `clarao` e `chama` (a coluna de fogo da fenda).
+- `sprites/chromite_sombras.webp`: o Chromite das Sombras, chefe. `soco` são duas rajadas, `chute` o murro com chute alto e `especial` a luz que cria o Ranger Vermelho das Sombras (`cl_surge`, `cl_corre`, `cl_arma`, `cl_some`). Traz também `tiro` e `clarao`.
+- O Maligore (`maligore.webp`) está guardado para a temporada do Espaço e não entra na Turbo.
 - `sprites/quadros.json`: onde fica cada quadro e a ordem de cada movimento.
 
 Formato do `quadros.json`, por boneco:
