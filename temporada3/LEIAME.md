@@ -20,6 +20,7 @@ O jogo ainda não usa nada desta pasta: o `index.html` não carrega estes arquiv
 - `sprites/demon_racer.webp`: o Demon Racer, chefe. `soco` lança a roda em chamas (`tiro`, rola no chão), `chute` são dois murros e um chute, `especial` chama o carro e `carro` é ele dirigindo.
 - `sprites/putra_pod_gigante.webp`: o Putra Pod gigante, chefe da Ilha de Muiranthias. `soco` são duas patadas, `chute` é a pancada no chão com onda, `especial` chama os casulos e `casulo` são os 3 quadros dele rachando.
 - `sprites/sombra_vermelho`, `sombra_azul`, `sombra_verde`, `sombra_amarela`, `sombra_rosa` (.webp): os Rangers das Sombras, inimigos das Minas de Ouro. São os cinco Turbo em cores escuras, com queda e fim iguais aos dos soldados.
+- `sprites/fantasma.webp`: o Ranger Fantasma, especial da temporada. No `especial` ele toca o rubi, some do quadro 5 ao 11 (no 9 o código leva ele para trás do inimigo) e volta com um gancho. `arma` são três tiros; traz também `tiro` e `clarao`. A arma sozinha está em `arma_fantasma.webp`. A forma da arma e os golpes são criação nossa.
 - `sprites/quadros.json`: onde fica cada quadro e a ordem de cada movimento.
 
 Formato do `quadros.json`, por boneco:
