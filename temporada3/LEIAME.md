@@ -8,6 +8,7 @@ O jogo ainda não usa nada desta pasta: o `index.html` não carrega estes arquiv
 - `sprites/soldado_martelo`, `soldado_lanca`, `soldado_raio` (.webp): variantes do soldado novo, cada uma com arma e golpes próprios. `soco` é o golpe 1 e `chute` o golpe 2. O de raio traz também `tiro` (projétil) e `clarao` (luz na mão).
 - `sprites/putra.webp`: o Putra Pod. A cabeça é invenção nossa, porque a foto de referência corta essa parte.
 - `sprites/chromite_azul`, `chromite_verde`, `chromite_rosa` (.webp): os Chromites, com bastão, pistola e sabre. `soco` é o golpe 1 e `chute` o golpe 2. O verde traz também `tiro` e `clarao`.
+- `sprites/divatox.webp`: a Divatox, chefe final. `soco` é a rajada, `chute` o chute alto e `especial` a chamada do torpedo. Traz também `tiro`, `clarao`, `torpedo` e `explosao`. Pernas, botas e golpes são criação nossa.
 - `sprites/quadros.json`: onde fica cada quadro e a ordem de cada movimento.
 
 Formato do `quadros.json`, por boneco:
