@@ -40,3 +40,8 @@ Desenho em pixel 1:1 com o jogo.
 - `mapas/minas_ouro.json`: Minas de Ouro (Nv 1610 a 1670), com o monte de ouro, os trilhos e o Chromite das Sombras.
 - `mapas/base_havoc.json`: Base Espacial do Havoc (Nv 1670 a 1735), a estação no espaço com a torre, o alvo de pouso e o General Havoc.
 - `mapas/camara_poder.json`: Câmara do Poder destruída (Nv 1735 a 1800), a sala dos Rangers em ruínas, onde fica o Goldgoyle.
+
+## Morfador
+
+- `morfador/hud_<cor>.webp` (420x286): chave e morfador lado a lado, na medida do morfador do Zeo.
+- `morfador/chave_<cor>.webp` (180x180): a chave sozinha. `morfador/morfador.webp`: o morfador sozinho.
