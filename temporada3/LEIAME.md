@@ -17,6 +17,7 @@ O jogo ainda não usa nada desta pasta: o `index.html` não carrega estes arquiv
 - `sprites/chromite_sombras.webp`: o Chromite das Sombras, chefe. `soco` são duas rajadas, `chute` o murro com chute alto e `especial` a luz que cria o Ranger Vermelho das Sombras (`cl_surge`, `cl_corre`, `cl_arma`, `cl_some`). Traz também `tiro` e `clarao`.
 - O Maligore (`maligore.webp`) está guardado para a temporada do Espaço e não entra na Turbo.
 - `sprites/goldgoyle.webp`: o Goldgoyle, chefe. `soco` são três rajadas de energia pela pedra da barriga, `chute` o murro e o gancho, e `especial` a investida (corre do quadro 8 ao 15). Traz também `tiro` e `clarao`.
+- `sprites/demon_racer.webp`: o Demon Racer, chefe. `soco` lança a roda em chamas (`tiro`, rola no chão), `chute` são dois murros e um chute, `especial` chama o carro e `carro` é ele dirigindo.
 - `sprites/quadros.json`: onde fica cada quadro e a ordem de cada movimento.
 
 Formato do `quadros.json`, por boneco:
