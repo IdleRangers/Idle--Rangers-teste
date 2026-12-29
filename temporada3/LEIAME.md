@@ -45,3 +45,4 @@ Desenho em pixel 1:1 com o jogo.
 
 - `morfador/hud_<cor>.webp` (420x286): chave e morfador lado a lado, na medida do morfador do Zeo.
 - `morfador/chave_<cor>.webp` (180x180): a chave sozinha. `morfador/morfador.webp`: o morfador sozinho.
+- `morfador/morfa_turbo.js` e `morfador/morfagem.webp`: animação de colocar um Ranger Turbo (2,7 s). `morfaTurbo.desenha(ctx, t, cor, arte, hud)` pinta um quadro; `TROCA` é a hora de trocar o Ranger no mapa.
