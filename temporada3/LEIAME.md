@@ -33,3 +33,4 @@ Desenho em pixel 1:1 com o jogo.
 - `mapas/<mapa>.json`: chão, peças e colisão no mesmo formato dos mapas do jogo. `mapas/<mapa>_volta.json`: pontos da volta da caçada, em quadrados. Nenhum está ligado no jogo.
 - `mapas/pista_alameda.json`: Pista da Alameda (Nv 1300 a 1360), o autódromo do Demon Racer.
 - `mapas/lago_alameda.json`: Lago da Alameda (Nv 1360 a 1420), com o cais do Elgar e o periscópio do submarino.
+- `mapas/galeao.json`: Galeão Fantasma (Nv 1420 a 1485), o convés com névoa onde fica o Rygog.
