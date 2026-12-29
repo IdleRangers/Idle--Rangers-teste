@@ -39,3 +39,4 @@ Desenho em pixel 1:1 com o jogo.
 - `mapas/submarino.json`: Submarino da Divatox (Nv 1550 a 1610), aberto por cima, com o trono, as casas de máquinas e o Porto.
 - `mapas/minas_ouro.json`: Minas de Ouro (Nv 1610 a 1670), com o monte de ouro, os trilhos e o Chromite das Sombras.
 - `mapas/base_havoc.json`: Base Espacial do Havoc (Nv 1670 a 1735), a estação no espaço com a torre, o alvo de pouso e o General Havoc.
+- `mapas/camara_poder.json`: Câmara do Poder destruída (Nv 1735 a 1800), a sala dos Rangers em ruínas, onde fica o Goldgoyle.
