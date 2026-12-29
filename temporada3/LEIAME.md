@@ -27,3 +27,8 @@ Formato do `quadros.json`, por boneco:
 - `s`: movimentos. `q` é a ordem dos quadros, `ms` o tempo de cada um e `hit` os momentos em que o golpe acerta.
 
 Desenho em pixel 1:1 com o jogo.
+
+## Mapas
+
+- `mapas/<mapa>.json`: chão, peças e colisão no mesmo formato dos mapas do jogo. `mapas/<mapa>_volta.json`: pontos da volta da caçada, em quadrados. Nenhum está ligado no jogo.
+- `mapas/pista_alameda.json`: Pista da Alameda (Nv 1300 a 1360), o autódromo do Demon Racer.
