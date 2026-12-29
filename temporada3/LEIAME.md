@@ -36,3 +36,4 @@ Desenho em pixel 1:1 com o jogo.
 - `mapas/galeao.json`: Galeão Fantasma (Nv 1420 a 1485), o convés com névoa onde fica o Rygog.
 - `mapas/ilha_muiranthias.json`: Ilha de Muiranthias (Nv 1485 a 1550), com o vulcão, o rio de lava e o templo do Putra Pod gigante.
 - `mapas/submarino.json`: Submarino da Divatox (Nv 1550 a 1610), aberto por cima, com o trono, as casas de máquinas e o Porto.
+- `mapas/minas_ouro.json`: Minas de Ouro (Nv 1610 a 1670), com o monte de ouro, os trilhos e o Chromite das Sombras.
