@@ -11,6 +11,7 @@ O jogo ainda não usa nada desta pasta: o `index.html` não carrega estes arquiv
 - `sprites/divatox.webp`: a Divatox, chefe final. `soco` é a rajada, `chute` o chute alto e `especial` a chamada do torpedo. Traz também `tiro`, `clarao`, `torpedo` e `explosao`. Pernas, botas e golpes são criação nossa.
 - `sprites/elgar.webp`: o Elgar, chefe, com a Espada de Cartas. `soco` é o tiro da espada, `chute` os dois cortes e `especial` a gargalhada antes de sumir. Traz também `tiro`, `clarao` e `cartas`.
 - `sprites/rygog.webp`: o Rygog, chefe. `soco` é o laser dos olhos (o raio é desenhado pelo código, não vem no sprite), `chute` o murro e `especial` os dois punhos no chão, que abrem uma onda.
+- `sprites/havoc.webp`: o General Havoc, chefe, de bastão. `soco` é o tiro do bastão, `chute` as duas pancadas e `especial` a chamada do Metallosaurus. Traz também `tiro`, `clarao` e `pisao` (a perna gigante, um quadro só, que o código faz cair).
 - `sprites/quadros.json`: onde fica cada quadro e a ordem de cada movimento.
 
 Formato do `quadros.json`, por boneco:
