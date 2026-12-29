@@ -6,6 +6,8 @@ O jogo ainda não usa nada desta pasta: o `index.html` não carrega estes arquiv
 - `sprites/arma_*` (.webp, 96x96): a arma sozinha, para menu, ficha e botão do golpe.
 - `sprites/soldado.webp`: o soldado novo, com o tamanho e os golpes do boneco de massa. Não substitui o boneco de massa.
 - `sprites/soldado_martelo`, `soldado_lanca`, `soldado_raio` (.webp): variantes do soldado novo, cada uma com arma e golpes próprios. `soco` é o golpe 1 e `chute` o golpe 2. O de raio traz também `tiro` (projétil) e `clarao` (luz na mão).
+- `sprites/putra.webp`: o Putra Pod. A cabeça é invenção nossa, porque a foto de referência corta essa parte.
+- `sprites/chromite_azul`, `chromite_verde`, `chromite_rosa` (.webp): os Chromites, com bastão, pistola e sabre. `soco` é o golpe 1 e `chute` o golpe 2. O verde traz também `tiro` e `clarao`.
 - `sprites/quadros.json`: onde fica cada quadro e a ordem de cada movimento.
 
 Formato do `quadros.json`, por boneco:
